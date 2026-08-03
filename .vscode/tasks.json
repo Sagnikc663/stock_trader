@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "flutter: build apk (debug)",
+      "type": "shell",
+      "command": "flutter build apk --debug",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "flutter: build apk (release)",
+      "type": "shell",
+      "command": "flutter build apk --release",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "flutter: build appbundle (release)",
+      "type": "shell",
+      "command": "flutter build appbundle --release",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "flutter: build ios (debug)",
+      "type": "shell",
+      "command": "flutter build ios --debug --no-codesign",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "flutter: build ios (release)",
+      "type": "shell",
+      "command": "flutter build ios --release --no-codesign",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "flutter: build ipa (release)",
+      "type": "shell",
+      "command": "flutter build ipa --release",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
